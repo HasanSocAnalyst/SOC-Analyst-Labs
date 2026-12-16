@@ -15,3 +15,5 @@ Collection of network traffic investigations focused on:
 - Case 002
 - Case 003
 - Case 004
+
+- [Case-004 — Koi Stealer Malware and C2 Investigation](Case-004/README.md)
