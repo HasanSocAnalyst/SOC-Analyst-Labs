@@ -1,5 +1,8 @@
 # SOC Investigation Report — Phishing Case-001
 
+> **Investigation type:** Controlled phishing training simulation, not a live organizational incident.
+
+
 ## 1. Incident Overview
 
 - **Case ID:** Phishing Case-001

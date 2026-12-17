@@ -1,5 +1,8 @@
 # Case-001 — Payroll Phishing and Encoded Attachment Analysis
 
+> **Investigation type:** Controlled phishing training simulation, not a live organizational incident.
+
+
 **Investigation Type:** Phishing Email / Attachment Analysis  
 **Evidence Source:** Simulated Email and Base64 Artifacts  
 **Tools:** Linux Terminal, Email Headers, Base64 Analysis  
