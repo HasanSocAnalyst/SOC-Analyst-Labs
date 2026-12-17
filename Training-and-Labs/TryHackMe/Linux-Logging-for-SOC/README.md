@@ -48,5 +48,5 @@ Successfully completed the room and identified relevant events using Linux log a
 
 ### Room Overview
 
-![Room Overview](screenshots/room_overview.png)
+Room Overview (screenshot not included in repository)
 

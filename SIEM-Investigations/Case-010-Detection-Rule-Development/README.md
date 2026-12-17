@@ -37,12 +37,12 @@ The detection was tuned and validated using controlled positive and negative tes
 
 ## Evidence
 
-- [Sysmon Telemetry](evidence/01-sysmon-telemetry.png)
-- [Initial Detection](evidence/02-initial-detection.png)
-- [Positive Validation](evidence/03-positive-validation.png)
-- [Historical Tuning](evidence/04-historical-tuning.png)
-- [Negative Test Telemetry](evidence/05-negative-test-telemetry.png)
-- [Final Detection Validation](evidence/06-final-detection-validation.png)
+- [Sysmon Telemetry](evidence/01-sysmon-telemetry.jpg)
+- [Initial Detection](evidence/02-initial-detection.PNG)
+- [Positive Validation](evidence/03-positive-validation.PNG)
+- [Historical Tuning](evidence/04-historical-tuning.PNG)
+- [Negative Test Telemetry](evidence/05-negative-test-telemetry.PNG)
+- [Final Detection Validation](evidence/06-final-detection-validation.PNG)
 
 ## Analyst Report
 

@@ -26,11 +26,11 @@ Analyzed email headers, SPF/DKIM authentication results, embedded URLs, and MIME
 
 ## Evidence
 
-![Email Header Analysis](evidence/01-email-header-analysis.png)
+Email Header Analysis (screenshot not included in repository)
 
-![Suspicious URL Analysis](evidence/02-suspicious-url-analysis.png)
+Suspicious URL Analysis (screenshot not included in repository)
 
-![Phishing Email Content](evidence/03-phishing-content.png)
+Phishing Email Content (screenshot not included in repository)
 
 ## Disposition
 

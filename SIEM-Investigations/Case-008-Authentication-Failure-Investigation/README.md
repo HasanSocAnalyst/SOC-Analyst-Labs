@@ -29,7 +29,7 @@ Splunk identified seven failed logons within a five-minute interval from `192.16
 2. [Failed logon details](evidence/02-failed-logon-details.png)
 3. [Authentication correlation](evidence/03-successful-authentication.png)
 4. [Post-login process review](evidence/04-post-login-process-review.png)
-5. [DismHost process validation](evidence/05-dismhost-parent-process.png)
+5. [DismHost process validation](evidence/05-dismost-parent-process.png)
 
 ## SOC Decision
 

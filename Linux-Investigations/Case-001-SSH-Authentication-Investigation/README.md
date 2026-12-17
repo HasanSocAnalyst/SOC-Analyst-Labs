@@ -39,7 +39,7 @@ The account owner confirmed the login was authorized. The activity was classifie
 ## Evidence
 
 - [SSH Authentication Sequence](evidence/01-ssh-authentication-sequence.png)
-- [Authentication Log Investigation](evidence/02-authentication-log-investigation.png)
+- [Authentication Log Investigation](evidence/02-authentication-sequence.png)
 
 ## Analyst Report
 

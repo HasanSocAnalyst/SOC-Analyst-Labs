@@ -32,7 +32,7 @@ Identified recurring DNS queries, approximately 48-second HTTPS communication in
 
 ![HTTP Responses](evidence/04-HTTP-Responses.png)
 
-![POST Pattern](evidence/5-Beaconing-Timing)
+![POST Pattern](evidence/05-Beaconing-Timing.png)
 
 ## Disposition
 
