@@ -1,21 +1,21 @@
-# TryHackMe Labs
+# Cybersecurity Training and Practical Labs
 
-Collection of completed TryHackMe rooms and cybersecurity learning exercises focused on:
+I use structured cybersecurity training to strengthen the technical skills required for security operations.
 
-- SOC Operations
-- Phishing Analysis
-- Threat Detection
-- Network Security
-- Windows Logging
-- Incident Investigation
+These exercises complement my independent investigations and reinforce practical security analysis techniques.
 
-## Completed Rooms
+## Investigation Portfolio
 
-- Junior Security Analyst Intro
-- SOC Role in Blue Team
-- Phishing Analysis Fundamentals
-- Phishing Emails in Action
-- Network Traffic Basics
-- Network Security Essentials
-- Windows Logging for SOC
-- Windows Threat Detection 1
+| Case | Investigation |
+|---|---|
+| Training | [TryHackMe](TryHackMe/) |
+
+## Technical Skills
+
+Security Operations, Log Analysis, Linux, Security Monitoring, Technical Documentation
+
+## Investigation Approach
+
+I focus on observable evidence, accurate findings, and clear documentation of investigation limitations.
+
+**Environment:** Independent cybersecurity practice and documented training investigations.

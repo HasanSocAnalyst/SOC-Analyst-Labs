@@ -1,16 +1,23 @@
-# Phishing Email Investigations
+# Email Security and Phishing Investigations
 
-SOC investigations covering email authentication, suspicious attachments, encoded content, phishing URLs, and social engineering.
+I investigate suspicious emails by examining message headers, sender authenticity, social engineering indicators, and available attachment evidence.
 
-## Investigations
+This collection includes controlled simulations and real suspicious messages, with investigation sources identified in the individual cases.
 
-- [Case-001 — Payroll Phishing and Encoded Attachment](Case-001-Payroll-Phishing-and-Encoded-Attachment/README.md)
-- [Case-002 — Cloud Storage Payment Phishing](Case-002-Cloud-Storage-Payment-Phishing/README.md)
+## Investigation Portfolio
+
+| Case | Investigation |
+|---|---|
+| Case-001 | [Payroll Phishing and Encoded Attachment](Case-001-Payroll-Phishing-and-Encoded-Attachment/) |
+| Case-002 | [Cloud Storage Payment Phishing](Case-002-Cloud-Storage-Payment-Phishing/) |
+| Case-003 | [State Farm Garmin Dash Cam Reward Phishing](Case-003-State-Farm-Garmin-Dash-Cam-Reward-Phishing/) |
+
+## Technical Skills
+
+Email Header Analysis, SPF, DKIM, DMARC, Phishing Triage, Attachment Analysis
 
 ## Investigation Approach
 
-Cases distinguish simulated activity from real-world evidence and confirmed compromise from suspected attacker behavior.
+I focus on observable evidence, accurate findings, and clear documentation of investigation limitations.
 
-## Skills Demonstrated
-
-Email Forensics · SPF/DKIM/DMARC · Base64 Analysis · Attachment Triage · URL Analysis · Incident Documentation
+**Environment:** Independent cybersecurity practice and documented training investigations.
