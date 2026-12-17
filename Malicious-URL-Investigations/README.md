@@ -1,24 +1,22 @@
 # Suspicious URL Investigations
 
-I assess suspicious URLs and domains using available threat intelligence, infrastructure information, and observable indicators.
-
-My objective is to establish the available evidence, assess risk, and recommend appropriate security actions.
+I assess suspicious URLs and domains using threat intelligence and available infrastructure evidence. My investigations focus on identifying relevant indicators, evaluating risk, and recommending appropriate security actions.
 
 ## Investigation Portfolio
 
 | Case | Investigation |
 |---|---|
-| Case-001 | [Investigation Case-001](Case-001/) |
-| Case-002 | [Investigation Case-002](Case-002/) |
-| Case-003 | [Investigation Case-003](Case-003/) |
-| Case-004 | [Investigation Case-004](Case-004/) |
+| Case-001 | [Malicious URL Investigations](Case-001/) |
+| Case-002 | [Malicious URL Investigations](Case-002/) |
+| Case-003 | [Malicious URL Investigations](Case-003/) |
+| Case-004 | [Malicious URL Investigations](Case-004/) |
 
 ## Technical Skills
 
-URL Analysis, Domain Investigation, Threat Intelligence, Indicator Analysis, Risk Assessment
+URL Analysis, Threat Intelligence, Domain Analysis, Indicator Analysis, Risk Assessment
 
 ## Investigation Approach
 
-I focus on observable evidence, accurate findings, and clear documentation of investigation limitations.
+My findings are based on available evidence. I document the investigation process, relevant observations, limitations, and appropriate next actions.
 
-**Environment:** Independent cybersecurity practice and documented training investigations.
+**Environment:** Independent security investigations, controlled simulations, and practical training.

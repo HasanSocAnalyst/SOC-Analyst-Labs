@@ -1,8 +1,6 @@
 # Cybersecurity Training and Practical Labs
 
-I use structured cybersecurity training to strengthen the technical skills required for security operations.
-
-These exercises complement my independent investigations and reinforce practical security analysis techniques.
+I use structured technical training to reinforce the skills required in security operations. These exercises complement my independent investigations and strengthen my practical understanding of security monitoring and analysis.
 
 ## Investigation Portfolio
 
@@ -12,10 +10,10 @@ These exercises complement my independent investigations and reinforce practical
 
 ## Technical Skills
 
-Security Operations, Log Analysis, Linux, Security Monitoring, Technical Documentation
+Security Operations, Linux, Log Analysis, Security Monitoring, Technical Documentation
 
 ## Investigation Approach
 
-I focus on observable evidence, accurate findings, and clear documentation of investigation limitations.
+My findings are based on available evidence. I document the investigation process, relevant observations, limitations, and appropriate next actions.
 
-**Environment:** Independent cybersecurity practice and documented training investigations.
+**Environment:** Independent security investigations, controlled simulations, and practical training.

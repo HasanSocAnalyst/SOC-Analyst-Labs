@@ -1,99 +1,37 @@
-# SIEM-001 – Suspicious PowerShell Enumeration Activity
+# SIEM-001 — PowerShell Enumeration
 
----
+**Tools / skills:** Splunk, Sysmon, PowerShell, timeline analysis
+**MITRE ATT&CK:** T1059.001, T1057, T1007, T1016, T1082
 
-## Case Objective
+## Investigation Summary
 
-Brief description of what this investigation demonstrates.
+Correlated PowerShell script-block and Sysmon process creation telemetry in Splunk.
 
----
+## Key Findings
 
-## Lab Environment
+Event 4104 recorded enumeration commands; Sysmon Event 1 established process context; a reconnaissance timeline was built.
 
-Operating System:
-Windows 10 22H2
+## Evidence
 
-PowerShell:
-5.1
+- [Count ParentImage](evidence/Count_ParentImage.png)
+- [GetComputer Info](evidence/GetComputer_Info.png)
+- [Get service](evidence/Get_service.png)
+- [PowerShell processCreation](evidence/PowerShell_processCreation.png)
+- [eventID 4104](evidence/eventID_4104.png)
+- [eventID count](evidence/eventID_count.png)
+- [powerShell operational](evidence/powerShell_operational.png)
+- [process exec timeline](evidence/process_exec_timeline.png)
 
-Splunk Enterprise:
-9.4.6
+## Disposition
 
-Splunk Universal Forwarder:
-10.4.1
+Authorized lab activity — benign.
 
-Sysmon:
-15.20
+## Skills Demonstrated
 
-PowerShell Script Block Logging:
-Enabled
+Splunk, Sysmon, PowerShell, timeline analysis.
 
-Sysmon Operational Logging:
-Enabled
+Training source: Authorized independent SOC lab.
 
----
+## Analyst Report
 
-## MITRE ATT&CK
-
-Technique:
-T1059.001 – PowerShell
-
-Technique:
-T1033 – System Owner/User Discovery
-
-Technique:
-T1082 – System Information Discovery
-
-Technique:
-T1007 – Service Discovery
-
-Technique:
-T1046 – Network Service Discovery
-
----
-
-## Windows Commands Used
-
-whoami
-
-hostname
-
-Get-Date
-
-Get-Process
-
-Get-Service
-
-Get-NetAdapter
-
-Get-NetIPAddress
-
-Get-ComputerInfo
-
-Get-PSDrive
-
----
-
-## Expected Telemetry
-
-Sysmon Event ID 1
-
-PowerShell Event ID 4104
-
-PowerShell Operational Logs
-
-Splunk Universal Forwarder
-
----
-
-## Expected Learning Outcomes
-
-Learn how to investigate PowerShell execution.
-
-Identify Event ID 4104.
-
-Correlate Sysmon with PowerShell logs.
-
-Map activity to MITRE ATT&CK.
-
-Document findings using a professional SOC analyst workflow.
+[Read the full analyst report](analyst_report.md)

@@ -42,3 +42,7 @@ Wireshark filtering · HTTP request analysis · Network IOC identification · C2
 [Read the full investigation report](report.md)
 
 **Training Source:** Malware-Traffic-Analysis.net — August 9, 2026, *First to Last* exercise.
+
+## Analyst Report
+
+[Read the full analyst report](analyst_report.md)

@@ -1,6 +1,6 @@
 # Linux Security Investigations
 
-I investigate Linux security events using system and authentication logs to identify suspicious access patterns and establish relevant execution context.
+I investigate Linux authentication and security events using system logs and command-line tools. My focus is identifying suspicious access patterns, reconstructing authentication activity, and evaluating potential security concerns.
 
 ## Investigation Portfolio
 
@@ -10,10 +10,10 @@ I investigate Linux security events using system and authentication logs to iden
 
 ## Technical Skills
 
-Linux, SSH, Authentication Logs, Bash, Log Analysis, Security Investigation
+Linux, Bash, SSH, Authentication Logs, Log Analysis
 
 ## Investigation Approach
 
-I focus on observable evidence, accurate findings, and clear documentation of investigation limitations.
+My findings are based on available evidence. I document the investigation process, relevant observations, limitations, and appropriate next actions.
 
-**Environment:** Independent cybersecurity practice and documented training investigations.
+**Environment:** Independent security investigations, controlled simulations, and practical training.

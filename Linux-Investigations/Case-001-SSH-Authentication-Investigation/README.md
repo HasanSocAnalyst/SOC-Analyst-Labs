@@ -73,4 +73,3 @@ No comprehensive endpoint activity review was performed. The investigation did n
 ## Training Source
 
 Independent Ubuntu Linux cybersecurity home lab.
-

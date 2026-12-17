@@ -1,23 +1,21 @@
 # Network Forensics Investigations
 
-I investigate network traffic using Wireshark and TShark to identify suspicious communications, examine protocol behavior, and assess potential command-and-control activity.
-
-My investigations distinguish observed network evidence from conclusions that require additional endpoint validation.
+I analyze packet captures to investigate suspicious network communications, identify potential malware activity, and assess command-and-control indicators. I correlate network evidence while distinguishing observed activity from unconfirmed conclusions.
 
 ## Investigation Portfolio
 
 | Case | Investigation |
 |---|---|
 | Case-002 | [Suspected FormBook C2 Traffic](Case-002/) |
-| Case-003 | [Network Traffic Investigation](Case-003/) |
+| Case-003 | [Case-009 — Suspected C2 Beaconing and Data Exfiltration](Case-003/) |
 | Case-004 | [Koi Stealer Network Investigation](Case-004/) |
 
 ## Technical Skills
 
-Wireshark, TShark, PCAP Analysis, TCP/IP, DNS, HTTP, Network Forensics, C2 Analysis
+Wireshark, TShark, PCAP Analysis, HTTP, DNS, TCP/IP, Network Forensics, C2 Analysis
 
 ## Investigation Approach
 
-I focus on observable evidence, accurate findings, and clear documentation of investigation limitations.
+My findings are based on available evidence. I document the investigation process, relevant observations, limitations, and appropriate next actions.
 
-**Environment:** Independent cybersecurity practice and documented training investigations.
+**Environment:** Independent security investigations, controlled simulations, and practical training.

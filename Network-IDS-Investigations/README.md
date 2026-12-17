@@ -1,8 +1,6 @@
 # Network Intrusion Detection
 
-I analyze network intrusion detection alerts and correlate them with packet-level evidence to determine whether suspicious activity warrants further investigation.
-
-My work focuses on alert validation, traffic analysis, and evidence-based escalation recommendations.
+I investigate Suricata IDS alerts by examining the underlying network traffic and validating detection context. My approach combines alert analysis with packet-level evidence to support investigation and escalation decisions.
 
 ## Investigation Portfolio
 
@@ -12,10 +10,10 @@ My work focuses on alert validation, traffic analysis, and evidence-based escala
 
 ## Technical Skills
 
-Suricata, IDS Alert Triage, Network Traffic Analysis, HTTP Analysis, Evidence Correlation
+Suricata, IDS Alert Triage, Packet Analysis, HTTP Analysis, Evidence Correlation
 
 ## Investigation Approach
 
-I focus on observable evidence, accurate findings, and clear documentation of investigation limitations.
+My findings are based on available evidence. I document the investigation process, relevant observations, limitations, and appropriate next actions.
 
-**Environment:** Independent cybersecurity practice and documented training investigations.
+**Environment:** Independent security investigations, controlled simulations, and practical training.

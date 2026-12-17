@@ -42,3 +42,12 @@ T1059.001 – PowerShell
 ## Conclusion
 
 The activity was confirmed as a benign lab simulation designed to generate telemetry associated with PowerShell execution policy bypass behavior.
+
+## Evidence Files
+
+- [powershell command](screenshots/powershell_command.png)
+- [sysmon event1](screenshots/sysmon_event1.png)
+
+## Analyst Report
+
+[Read the full analyst report](report.md)

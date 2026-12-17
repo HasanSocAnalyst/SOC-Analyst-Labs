@@ -42,3 +42,13 @@ Wazuh correctly detected PowerShell spawning `cmd.exe`. The activity was intenti
 ## Evidence
 
 See the `evidence/` directory for supporting screenshots.
+
+## Evidence Files
+
+- [01 windows process activity](evidence/01-windows-process-activity.PNG)
+- [03 process chain](evidence/03-process-chain.PNG)
+- [05 rule mitre mapping](evidence/05-rule-mitre-mapping.PNG)
+
+## Analyst Report
+
+[Read the full analyst report](Analyst_Report.md)

@@ -93,3 +93,26 @@ traffic analysis exercise from
 Original capture and IDS alerts were provided by the
 training source. Investigation findings and reporting
 were independently developed as a training exercise.
+
+## Evidence Files
+
+- [01 capture overview](evidence/01-capture-overview.png)
+- [02 protocol hierarchy](evidence/02-protocol-hierarchy.png)
+- [03 ethernet conversations](evidence/03-ethernet-conversations.png)
+- [04 ipv4 conversations](evidence/04-ipv4-conversations.png)
+- [05 suspicious ip communications](evidence/05-suspicious-ip-communications.png)
+- [06 workstation domain controller activity](evidence/06-workstation-domain-controller-activity.png)
+- [07 suspicious dns activity](evidence/07-suspicious-dns-activity.png)
+- [08 suspicious http requests](evidence/08-suspicious-http-requests.png)
+- [09 suspicious tls connections](evidence/09-suspicious-tls-connections.png)
+- [10 suspicious communication timeline](evidence/10-suspicious-communication-timeline.png)
+- [11 threat intelligence ip1](evidence/11-threat-intelligence-ip1.png)
+- [12 threat intelligence ip2](evidence/12-threat-intelligence-ip2.png)
+- [13 threat intelligence domain](evidence/13-threat-intelligence-domain.png)
+- [14 domain controller rpc activity](evidence/14-domain-controller-rpc-activity.png)
+- [15 smb activity review](evidence/15-smb-activity-review.png)
+- [16 security alert correlation](evidence/16-security-alert-correlation.png)
+- [17 network resource access](evidence/17-network-resource-access.png)
+- [18 directional data volume](evidence/18-directional-data-volume.png)
+- [19 beaconing intervals](evidence/19-beaconing-intervals.png)
+- [20 koi stealer http posts](evidence/20-koi-stealer-http-posts.png)

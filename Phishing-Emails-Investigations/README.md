@@ -1,8 +1,6 @@
-# Email Security and Phishing Investigations
+# Email Security Investigations
 
-I investigate suspicious emails by examining message headers, sender authenticity, social engineering indicators, and available attachment evidence.
-
-This collection includes controlled simulations and real suspicious messages, with investigation sources identified in the individual cases.
+I investigate suspicious emails through header analysis, sender verification, social engineering indicators, and available attachment evidence. I document findings and recommend appropriate protective actions without interacting with suspicious links.
 
 ## Investigation Portfolio
 
@@ -18,6 +16,8 @@ Email Header Analysis, SPF, DKIM, DMARC, Phishing Triage, Attachment Analysis
 
 ## Investigation Approach
 
-I focus on observable evidence, accurate findings, and clear documentation of investigation limitations.
+My findings are based on available evidence. I document the investigation process, relevant observations, limitations, and appropriate next actions.
 
-**Environment:** Independent cybersecurity practice and documented training investigations.
+**Environment:** Independent security investigations, controlled simulations, and practical training.
+
+The payroll phishing case is a controlled simulation.

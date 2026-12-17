@@ -1,14 +1,12 @@
 # Wazuh Security Investigations
 
-I use Wazuh to monitor Windows endpoints, investigate security alerts, and distinguish legitimate activity from behavior that requires further investigation.
-
-My work includes endpoint monitoring, process analysis, suspicious command execution, and persistence investigations.
+I use Wazuh to monitor Windows endpoints, validate security alerts, and investigate suspicious process activity. I examine execution context and supporting telemetry before determining whether activity is benign or requires further investigation.
 
 ## Investigation Portfolio
 
 | Case | Investigation |
 |---|---|
-| Case-001 | [Agent Registration](Case-001-Agent-Registration/) |
+| Case-001 | [Wazuh Agent Registration and Lab Setup](Case-001-Agent-Registration/) |
 | Case-002 | [PowerShell Enumeration](Case-002-PowerShell-Enumeration/) |
 | Case-003 | [Suspicious Process Execution](Case-003-Suspicious-Process-Execution/) |
 | Case-004 | [Suspicious Dllhost Process](Case-004-Suspicious-Dllhost-Process/) |
@@ -18,10 +16,10 @@ My work includes endpoint monitoring, process analysis, suspicious command execu
 
 ## Technical Skills
 
-Wazuh, Endpoint Monitoring, Alert Triage, Process Analysis, Windows Telemetry, MITRE ATT&CK
+Wazuh, Endpoint Monitoring, Alert Triage, Process Analysis, Windows Telemetry, Persistence Analysis
 
 ## Investigation Approach
 
-I focus on observable evidence, accurate findings, and clear documentation of investigation limitations.
+My findings are based on available evidence. I document the investigation process, relevant observations, limitations, and appropriate next actions.
 
-**Environment:** Independent cybersecurity practice and documented training investigations.
+**Environment:** Independent security investigations, controlled simulations, and practical training.

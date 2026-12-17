@@ -1,24 +1,22 @@
 # Windows Endpoint Investigations
 
-I analyze Sysmon telemetry to understand process execution, parent-child relationships, command-line activity, and potentially suspicious Windows behavior.
-
-My approach focuses on establishing execution context before reaching an incident classification.
+I investigate Windows endpoint activity through Sysmon telemetry, examining process execution, command-line arguments, and parent-child process relationships. My focus is understanding what executed and establishing the context behind suspicious activity.
 
 ## Investigation Portfolio
 
 | Case | Investigation |
 |---|---|
-| Case-002 | [Investigation Case-002](Case-002/) |
-| Case-003 | [Investigation Case-003](Case-003/) |
-| Case-004 | [Investigation Case-004](Case-004/) |
+| Case-002 | [Case 002 - PowerShell ExecutionPolicy Bypass](Case-002/) |
+| Case-003 | [Sysmon Investigation Case 003](Case-003/) |
+| Case-004 | [Sysmon Investigation Case 004](Case-004/) |
 | Case-005 | [Investigation Case-005](Case-005/) |
 
 ## Technical Skills
 
-Sysmon, Windows Event Logs, Process Trees, Command-Line Analysis, Endpoint Investigation
+Sysmon, Process Analysis, Windows Event Logs, Command-Line Analysis, Endpoint Security
 
 ## Investigation Approach
 
-I focus on observable evidence, accurate findings, and clear documentation of investigation limitations.
+My findings are based on available evidence. I document the investigation process, relevant observations, limitations, and appropriate next actions.
 
-**Environment:** Independent cybersecurity practice and documented training investigations.
+**Environment:** Independent security investigations, controlled simulations, and practical training.

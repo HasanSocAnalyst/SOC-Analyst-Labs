@@ -62,4 +62,8 @@ Wazuh correctly detected potentially suspicious use of `certutil.exe`, but inves
 - LOLBin investigation  
 - Hash reputation analysis  
 - MITRE ATT&CK interpretation  
-- Alert disposition  
+- Alert disposition
+
+## Analyst Report
+
+[Read the full analyst report](Analyst_Report.md)

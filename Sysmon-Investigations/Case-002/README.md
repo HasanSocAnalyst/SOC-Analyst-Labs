@@ -28,3 +28,12 @@ Determine:
 ## Classification
 
 Benign Administrative Activity
+
+## Evidence Files
+
+- [powershell Command](screenshots/powershell_Command.png)
+- [sysmon event1](screenshots/sysmon_event1.png)
+
+## Analyst Report
+
+[Read the full analyst report](report.md)

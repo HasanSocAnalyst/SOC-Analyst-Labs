@@ -41,4 +41,8 @@ The scheduled task was deleted and its associated artifacts were removed. Verifi
 - Process-chain analysis  
 - Scheduled-task persistence analysis  
 - MITRE ATT&CK mapping  
-- Remediation and verification  
+- Remediation and verification
+
+## Analyst Report
+
+[Read the full analyst report](Analyst_Report.md)

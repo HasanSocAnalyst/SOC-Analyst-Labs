@@ -40,3 +40,7 @@ The authentication pattern warrants investigation in a production environment, b
 ## Skills Demonstrated
 
 Splunk SPL, Windows Event ID 4624/4625 analysis, authentication correlation, detection thresholds, Sysmon process investigation, and evidence-based SOC reporting.
+
+## Analyst Report
+
+[Read the full analyst report](Analyst_Report.md)

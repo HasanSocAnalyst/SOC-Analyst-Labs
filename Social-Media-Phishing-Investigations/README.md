@@ -1,8 +1,6 @@
 # Social Engineering Investigations
 
-I investigate suspicious social media messages, impersonation attempts, and trust-based phishing tactics.
-
-My work focuses on verifying claims, preserving evidence, identifying manipulation techniques, and recommending appropriate protective actions.
+I investigate suspicious social media messages, impersonation attempts, and trust-based phishing. I focus on verifying claims, preserving evidence, identifying manipulation tactics, and recommending protective actions.
 
 ## Investigation Portfolio
 
@@ -12,10 +10,10 @@ My work focuses on verifying claims, preserving evidence, identifying manipulati
 
 ## Technical Skills
 
-Social Engineering Analysis, Phishing Investigation, Evidence Preservation, Impersonation Detection
+Social Engineering, Phishing Analysis, Evidence Preservation, Impersonation Detection
 
 ## Investigation Approach
 
-I focus on observable evidence, accurate findings, and clear documentation of investigation limitations.
+My findings are based on available evidence. I document the investigation process, relevant observations, limitations, and appropriate next actions.
 
-**Environment:** Independent cybersecurity practice and documented training investigations.
+**Environment:** Independent security investigations, controlled simulations, and practical training.

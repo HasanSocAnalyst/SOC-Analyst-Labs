@@ -83,4 +83,3 @@ The detection was validated as an SPL search, not deployed as a scheduled produc
 ## Training Source
 
 Independent Windows and Splunk cybersecurity home lab.
-

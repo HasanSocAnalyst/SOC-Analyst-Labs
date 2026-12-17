@@ -26,3 +26,18 @@ Investigated suspicious scheduled-task activity involving `schtasks.exe` and a b
 The investigation confirmed scheduled-task execution and subsequent discovery commands. The activity was intentionally generated in an authorized lab environment. No real-world compromise was established.
 
 **Skills Demonstrated:** Alert triage, Sysmon analysis, SPL searches, process correlation, MITRE ATT&CK mapping, and evidence-based reporting.
+
+## Evidence Files
+
+- [01 windows task execution](evidence/01-windows-task-execution.png)
+- [02 wazuh scheduled task alert](evidence/02-wazuh-scheduled-task-alert.png)
+- [03 wazuh detection mitre](evidence/03-wazuh-detection-mitre.png)
+- [04 splunk task creation](evidence/04-splunk-task-creation.png)
+- [05 splunk task run](evidence/05-splunk-task-run.png)
+- [06 splunk task process chain](evidence/06-splunk-task-process-chain.png)
+- [07 splunk child processes](evidence/07-splunk-child-processes.png)
+- [08 splunk powershell activity](evidence/08-splunk-powershell-activity.png)
+
+## Analyst Report
+
+[Read the full analyst report](Analyst_Report.md)

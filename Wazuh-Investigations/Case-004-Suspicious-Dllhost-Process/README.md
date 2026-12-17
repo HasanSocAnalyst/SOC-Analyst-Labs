@@ -59,4 +59,8 @@ Wazuh correctly detected activity matching its suspicious `dllhost.exe` rule, bu
 - MITRE ATT&CK interpretation  
 - Hash reputation analysis  
 - Threat intelligence enrichment  
-- Alert disposition  
+- Alert disposition
+
+## Analyst Report
+
+[Read the full analyst report](Analyst_Report.md)

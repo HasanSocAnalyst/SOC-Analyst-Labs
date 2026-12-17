@@ -1,65 +1,36 @@
-# SIEM-002 — Suspicious Encoded PowerShell Execution
+# SIEM-002 — Encoded PowerShell
 
-## Objective
+**Tools / skills:** SPL, Base64 decoding, process correlation
+**MITRE ATT&CK:** T1059.001, T1027, T1082
 
-Investigate PowerShell activity involving the `-EncodedCommand` parameter and determine whether the execution was 
-benign or malicious.
+## Investigation Summary
 
----
+Investigated Base64-encoded PowerShell execution using Splunk.
 
-## Lab Environment
+## Key Findings
 
-* Windows 10 22H2
-* PowerShell 5.1
-* Sysmon 15.20
-* Splunk Enterprise 9.4.6
-* Universal Forwarder 10.4.1
-* PowerShell Script Block Logging: Enabled
-* Sysmon Logging: Enabled
+The -EncodedCommand argument decoded to Get-ComputerInfo; Sysmon Event 1 and PowerShell Event 4104 were reviewed; no malicious child processes were observed.
 
----
+## Evidence
 
-## MITRE ATT&CK
+- [DetectPowerShellExecution](evidence/DetectPowerShellExecution.png)
+- [ExtractExecutionContext](evidence/ExtractExecutionContext.png)
+- [IDscriptBlockEvents](evidence/IDscriptBlockEvents.png)
+- [VerifyDecodedCommand](evidence/VerifyDecodedCommand.png)
+- [decodedResult](evidence/decodedResult.png)
+- [telemetryGeneration](evidence/telemetryGeneration.png)
+- [verifyPowerShellTelemetry](evidence/verifyPowerShellTelemetry.png)
 
-* **T1059.001** — PowerShell
-* **T1027** — Obfuscated/Compressed Files or Information
-* **T1082** — System Information Discovery
+## Disposition
 
----
+Authorized lab activity — benign.
 
-## Windows Commands Used
+## Skills Demonstrated
 
-### Step 1 — Create encoded command
+SPL, Base64 decoding, process correlation.
 
-```powershell
-$cmd = 'Get-ComputerInfo'
-$bytes = [System.Text.Encoding]::Unicode.GetBytes($cmd)
-$encoded = [Convert]::ToBase64String($bytes)
-$encoded
-```
+Training source: Authorized independent SOC lab.
 
-### Step 2 — Execute encoded PowerShell
+## Analyst Report
 
-```powershell
-powershell.exe -EncodedCommand RwBlAHQALQBDAG8AbQBwAHUAdABlAHIASQBuAGYAbwA=
-```
-
----
-
-## Expected Telemetry
-
-* PowerShell Event ID **4104**
-* Sysmon Event ID **1**
-* Command line containing **-EncodedCommand**
-* Decoded script block text showing **Get-ComputerInfo**
-
----
-
-## Expected Learning Outcomes
-
-* Detect encoded PowerShell execution.
-* Identify the `-EncodedCommand` parameter in Sysmon.
-* Correlate Sysmon and Event ID 4104 telemetry.
-* Decode Base64 PowerShell commands.
-* Determine whether the activity is benign or suspicious.
-
+[Read the full analyst report](analyst_report.md)

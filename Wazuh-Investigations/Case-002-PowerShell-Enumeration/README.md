@@ -1,4 +1,4 @@
-# WAZUH-001 — PowerShell Enumeration
+# WAZUH-002 — PowerShell Enumeration
 
 ## Objective
 
@@ -51,3 +51,14 @@ Screenshots documenting:
 - Parent/child process relationship
 - Rule 92066
 - MITRE T1059.001 mapping
+
+## Evidence Files
+
+- [01 powershell enumeration](evidence/01-powershell-enumeration.jpg)
+- [02 wazuh detection](evidence/02-wazuh-detection.PNG)
+- [03 process chain](evidence/03-process-chain.PNG)
+- [04 rule mitre mapping](evidence/04-rule-mitre-mapping.jpg)
+
+## Analyst Report
+
+[Read the full analyst report](Analyst_Report.md)

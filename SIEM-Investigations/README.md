@@ -1,8 +1,6 @@
 # SIEM Investigations
 
-I use Splunk to investigate suspicious endpoint activity, correlate security events, identify potential threats, and make evidence-based classification and escalation decisions.
-
-My investigations cover PowerShell execution, persistence mechanisms, authentication failures, suspicious network connections, Windows services, and detection rule development.
+I use Splunk to investigate suspicious security events, correlate Windows telemetry, and determine which activities require further investigation or escalation. My work covers PowerShell execution, persistence, authentication, network connections, Windows services, and detection engineering.
 
 ## Investigation Portfolio
 
@@ -19,10 +17,10 @@ My investigations cover PowerShell execution, persistence mechanisms, authentica
 
 ## Technical Skills
 
-Splunk Enterprise, SPL, Sysmon, Windows Event Logs, PowerShell Logging, Event Correlation, Detection Tuning, MITRE ATT&CK, Incident Reporting
+Splunk Enterprise, SPL, Sysmon, Windows Event Logs, PowerShell Logging, Detection Engineering, MITRE ATT&CK
 
 ## Investigation Approach
 
-I focus on observable evidence, accurate findings, and clear documentation of investigation limitations.
+My findings are based on available evidence. I document the investigation process, relevant observations, limitations, and appropriate next actions.
 
-**Environment:** Independent cybersecurity practice and documented training investigations.
+**Environment:** Independent security investigations, controlled simulations, and practical training.

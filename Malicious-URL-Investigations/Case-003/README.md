@@ -1,17 +1,36 @@
-# Malicious URL Investigations
+# URL-003 — Suspicious Redirect Chain
 
-Collection of URL and domain investigations focused on:
+**Tools / skills:** URLScan, VirusTotal, redirect analysis
+**MITRE ATT&CK:** Not assigned
 
-- URL Reputation Analysis
-- Domain Intelligence
-- WHOIS Research
-- VirusTotal Analysis
-- URLScan Investigation
-- IOC Identification
+## Investigation Summary
 
-## Cases
+Investigated a multi-domain redirect chain.
 
-- Case 001
-- Case 002
-- Case 003
-- Case 004
+## Key Findings
+
+Two redirects and intermediate infrastructure were documented; credential exfiltration was not established.
+
+## Evidence
+
+- [case4 URLscan1](screenshots/case4_URLscan1.png)
+- [case4 URLscan2](screenshots/case4_URLscan2.png)
+- [case4 URLscan3](screenshots/case4_URLscan3.png)
+- [case4 URLscan4 API](screenshots/case4_URLscan4_API.png)
+- [case4 VirusTotal1](screenshots/case4_VirusTotal1.png)
+- [case4 VirusTotal2](screenshots/case4_VirusTotal2.png)
+- [case4 VirusTotal3](screenshots/case4_VirusTotal3.png)
+
+## Disposition
+
+Suspicious — phishing not confirmed.
+
+## Skills Demonstrated
+
+URLScan, VirusTotal, redirect analysis.
+
+Training source: Historical URL investigation; source provenance not specified.
+
+## Analyst Report
+
+[Read the full analyst report](report.md)

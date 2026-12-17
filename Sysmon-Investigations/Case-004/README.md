@@ -45,3 +45,12 @@ T1105 – Ingress Tool Transfer
 ## Conclusion
 
 The activity generated telemetry commonly associated with malware download attempts and was successfully detected through Sysmon logging.
+
+## Evidence Files
+
+- [powershell command](screenshots/powershell_command.png)
+- [sysmon event1](screenshots/sysmon_event1.png)
+
+## Analyst Report
+
+[Read the full analyst report](report.md)
